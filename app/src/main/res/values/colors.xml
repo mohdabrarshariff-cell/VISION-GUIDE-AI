@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#155EEF</color>
+    <color name="bg_main">#FFFFFF</color>
+    <color name="bg_secondary">#F1F5F9</color>
+    <color name="heading">#172B4D</color>
+    <color name="text">#475569</color>
+    <color name="success">#0F9D83</color>
+    <color name="warning">#F59E0B</color>
+    <color name="danger">#DC2626</color>
+    <color name="border">#E2E8F0</color>
+    <color name="primary_tint">#E8EFFE</color>
+    <color name="primary_tint_stroke">#BFD2FB</color>
+    <color name="success_tint">#E3F5F1</color>
+    <color name="success_tint_stroke">#A7DDD2</color>
+    <color name="warning_tint">#FEF3DC</color>
+    <color name="warning_tint_stroke">#FBD38D</color>
+    <color name="peach_tint">#FCEFE3</color>
+    <color name="peach_tint_stroke">#F6CFAA</color>
+</resources>

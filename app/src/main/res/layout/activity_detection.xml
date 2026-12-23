@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_main" android:padding="16dp">
+    <TextView android:id="@+id/detectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Walking guide" android:textColor="@color/heading" android:textSize="26sp" android:textStyle="bold" android:padding="8dp" />
+    <TextView android:id="@+id/detectionStatus" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginStart="8dp" android:background="@drawable/bg_chip"
+        android:text="Starting..." android:textColor="@color/primary" android:textSize="14sp"
+        android:paddingStart="14dp" android:paddingEnd="14dp" android:paddingTop="6dp" android:paddingBottom="6dp" />
+    <androidx.camera.view.PreviewView android:id="@+id/cameraPreview"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:layout_marginTop="12dp" app:implementationMode="compatible" />
+    <TextView android:id="@+id/detectionResult" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="12dp" android:background="@drawable/bg_card" android:minLines="2"
+        android:text="Guidance appears here." android:textColor="@color/heading" android:textSize="22sp" android:textStyle="bold" android:padding="16dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center" android:paddingTop="12dp">
+        <Button android:id="@+id/pauseDetectionButton" android:layout_width="0dp" android:layout_height="58dp" android:layout_weight="1"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:layout_marginEnd="6dp" android:background="@drawable/bg_primary_button" android:text="⏸  Pause"
+            android:textColor="#FFFFFF" android:textAllCaps="false" android:textStyle="bold" />
+        <Button android:id="@+id/stopDetectionButton" android:layout_width="0dp" android:layout_height="58dp" android:layout_weight="1"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:layout_marginStart="6dp" android:background="@drawable/bg_stop" android:text="⏹  Stop"
+            android:textColor="#FFFFFF" android:textAllCaps="false" android:textStyle="bold" />
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Prototype only: camera guidance can be wrong or miss things. Do not use it as a replacement for a white cane, guide dog or mobility training."
+        android:textColor="@color/danger" android:textSize="12sp" android:padding="8dp" />
+</LinearLayout>

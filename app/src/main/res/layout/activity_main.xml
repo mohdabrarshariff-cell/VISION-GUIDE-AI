@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_main" android:fillViewport="true">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:contentDescription="VisionGuide AI home screen"
+                    android:text="◉  VisionGuide AI" android:textColor="@color/heading" android:textSize="28sp" android:textStyle="bold" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp" android:text="See the world, hear it described"
+                    android:textColor="@color/success" android:textSize="15sp" />
+            </LinearLayout>
+            <Button android:id="@+id/settingsButton" android:layout_width="56dp" android:layout_height="56dp"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:background="@drawable/bg_card" android:contentDescription="Settings"
+                android:text="⚙" android:textColor="@color/heading" android:textSize="24sp" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:background="@drawable/bg_hero"
+            android:orientation="vertical" android:padding="22dp">
+            <TextView android:id="@+id/statusText" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:accessibilityLiveRegion="polite" android:text="Voice assistant is ready"
+                android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" />
+            <TextView android:id="@+id/helpText" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Say “Hey Vision Guide” any time, then: walking guide, read text, open an app, call a friend, or just chat."
+                android:textColor="#EAF6FF" android:textSize="15sp" />
+            <Button android:id="@+id/voiceButton" android:layout_width="match_parent" android:layout_height="64dp"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:layout_marginTop="18dp" android:background="@drawable/bg_mic"
+                android:contentDescription="Pause or resume the voice assistant" android:text="🎙  Voice assistant is on"
+                android:textColor="@color/primary" android:textAllCaps="false" android:textSize="18sp" android:textStyle="bold" />
+        </LinearLayout>
+
+        <Button android:id="@+id/startGuideButton" android:layout_width="match_parent" android:layout_height="64dp"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:layout_marginTop="16dp" android:background="@drawable/bg_primary_button"
+            android:text="📷  Start Detection" android:textColor="#FFFFFF"
+            android:textAllCaps="false" android:textSize="19sp" android:textStyle="bold" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Assistive features"
+            android:textColor="@color/heading" android:textSize="21sp" android:textStyle="bold" />
+
+        <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:columnCount="2" android:useDefaultMargins="true">
+            <Button android:id="@+id/objectButton" android:layout_width="0dp" android:layout_height="116dp" android:layout_columnWeight="1"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:background="@drawable/bg_tile_1" android:text="👁&#10;Find objects" android:textColor="@color/heading"
+                android:textAllCaps="false" android:textSize="16sp" android:textStyle="bold" />
+            <Button android:id="@+id/textButton" android:layout_width="0dp" android:layout_height="116dp" android:layout_columnWeight="1"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:background="@drawable/bg_tile_2" android:text="📖&#10;Read text" android:textColor="@color/heading"
+                android:textAllCaps="false" android:textSize="16sp" android:textStyle="bold" />
+            <Button android:id="@+id/obstacleButton" android:layout_width="0dp" android:layout_height="116dp" android:layout_columnWeight="1"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:background="@drawable/bg_tile_3" android:text="🧭&#10;Walking guide" android:textColor="@color/heading"
+                android:textAllCaps="false" android:textSize="16sp" android:textStyle="bold" />
+            <Button android:id="@+id/navigationButton" android:layout_width="0dp" android:layout_height="116dp" android:layout_columnWeight="1"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:background="@drawable/bg_tile_4" android:text="🗺&#10;Navigate" android:textColor="@color/heading"
+                android:textAllCaps="false" android:textSize="16sp" android:textStyle="bold" />
+            <Button android:id="@+id/currencyButton" android:layout_width="0dp" android:layout_height="116dp" android:layout_columnWeight="1"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:background="@drawable/bg_tile_5" android:text="💵&#10;Rupee notes" android:textColor="@color/heading"
+                android:textAllCaps="false" android:textSize="16sp" android:textStyle="bold" />
+            <Button android:id="@+id/personButton" android:layout_width="0dp" android:layout_height="116dp" android:layout_columnWeight="1"
+                android:foreground="?android:attr/selectableItemBackground"
+                android:background="@drawable/bg_tile_6" android:text="🧍&#10;People ahead" android:textColor="@color/heading"
+                android:textAllCaps="false" android:textSize="16sp" android:textStyle="bold" />
+        </GridLayout>
+
+        <Button android:id="@+id/emergencyButton" android:layout_width="match_parent" android:layout_height="68dp"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:layout_marginTop="18dp" android:background="@drawable/bg_emergency"
+            android:text="🚨  Emergency assistance" android:textColor="#FFFFFF"
+            android:textAllCaps="false" android:textSize="18sp" android:textStyle="bold" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Hands-free: after one-time setup by a sighted helper, just say “Hey Vision Guide”. Open ⚙ Settings to set your emergency contact, nicknames and voice."
+            android:textColor="@color/text" android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>

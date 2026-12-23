@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg_main" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="⚙  Settings" android:textColor="@color/heading" android:textSize="28sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:text="Set up your assistant. A sighted helper can do this once."
+            android:textColor="@color/text" android:textSize="14sp" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp"
+            android:text="Your name" android:textColor="@color/heading" android:textSize="16sp" android:textStyle="bold" />
+        <EditText android:id="@+id/nameInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:background="@drawable/bg_input" android:hint="So the assistant can greet you"
+            android:inputType="textPersonName" android:padding="14dp" android:textColor="@color/heading" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp"
+            android:text="Emergency contact number" android:textColor="@color/heading" android:textSize="16sp" android:textStyle="bold" />
+        <EditText android:id="@+id/emergencyInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:background="@drawable/bg_input" android:hint="Called when you say “emergency”"
+            android:inputType="phone" android:padding="14dp" android:textColor="@color/heading" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp"
+            android:text="Nicknames for calling" android:textColor="@color/heading" android:textSize="16sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp"
+            android:text="One per line, like:  friend = Rahul Kumar   or   mom = Mother. Then say “call my friend”."
+            android:textColor="@color/text" android:textSize="13sp" />
+        <EditText android:id="@+id/aliasInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:background="@drawable/bg_input" android:hint="friend = Rahul Kumar"
+            android:inputType="textMultiLine" android:minLines="3" android:gravity="top" android:padding="14dp" android:textColor="@color/heading" />
+
+        <TextView android:id="@+id/rateLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="18dp"
+            android:text="Speaking speed" android:textColor="@color/heading" android:textSize="16sp" android:textStyle="bold" />
+        <SeekBar android:id="@+id/rateSeek" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="6dp" android:max="10" />
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14dp"
+            android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/bg_card" android:padding="14dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="Wake word “Hey Vision Guide”" android:textColor="@color/heading" android:textSize="16sp" />
+            <Switch android:id="@+id/wakeSwitch" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp"
+            android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/bg_card" android:padding="14dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="Talk less (only important warnings)" android:textColor="@color/heading" android:textSize="16sp" />
+            <Switch android:id="@+id/quietSwitch" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <Button android:id="@+id/permButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="18dp"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:background="@drawable/bg_tile_4" android:text="Allow contacts, calls and call history"
+            android:textAllCaps="false" android:textColor="@color/heading" android:textSize="16sp" android:textStyle="bold" />
+        <Button android:id="@+id/overlayButton" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="10dp"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:background="@drawable/bg_tile_3" android:text="Allow opening from the background"
+            android:textAllCaps="false" android:textColor="@color/heading" android:textSize="16sp" android:textStyle="bold" />
+
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp"
+            android:text="Things you can say" android:textColor="@color/heading" android:textSize="18sp" android:textStyle="bold" />
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="6dp"
+            android:background="@drawable/bg_card" android:padding="14dp" android:textColor="@color/text" android:textSize="14sp"
+            android:text="• “Open Instagram” / “Open WhatsApp”&#10;• “Call Rahul” / “Call my friend”&#10;• “Who called me?” / “Missed calls”&#10;• “Walking guide”, “Find objects”, “Read text”&#10;• “Check this rupee note”&#10;• “Navigate to the pharmacy”&#10;• “Emergency”&#10;• “Talk less”, “Repeat”, “Goodbye”&#10;• Or just chat: “How are you?”, “Tell me a joke”" />
+
+        <Button android:id="@+id/saveButton" android:layout_width="match_parent" android:layout_height="60dp" android:layout_marginTop="22dp"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:background="@drawable/bg_primary_button" android:text="Save settings"
+            android:textAllCaps="false" android:textColor="#FFFFFF" android:textSize="18sp" android:textStyle="bold" />
+        <Button android:id="@+id/backButton" android:layout_width="match_parent" android:layout_height="52dp" android:layout_marginTop="10dp"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:background="@drawable/bg_card" android:text="Back"
+            android:textAllCaps="false" android:textColor="@color/heading" android:textSize="16sp" />
+    </LinearLayout>
+</ScrollView>
